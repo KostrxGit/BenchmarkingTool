@@ -1,0 +1,8 @@
+:root { --bg: #0f1218; --card: #161a22; --text: #e9eef7; }
+html, body, #root { height: 100%; }
+body { margin:0; background: linear-gradient(180deg, #0b0f16, #141a24); color: var(--text); font-family: Inter, system-ui, sans-serif; }
+.container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.title { text-align: center; font-weight: 700; font-size: 28px; margin: 18px 0 28px; }
+.card { background: var(--card); border: 1px solid #263042; border-radius: 16px; padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+.tableWrap { overflow: auto; }
+.badge { display:inline-block; padding:4px 8px; border-radius:6px; background:#233048; }
